@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudCompare | Explore. Compare. Learn.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">☁ CloudCompare</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#compare">Compare</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <span class="hero-tag">EXPLORE THE CLOUD</span>
+        <h1>Compare Cloud Platforms</h1>
+        <p>
+            Explore and compare AWS, Microsoft Azure
+            and Google Cloud services in one place.
+        </p>
+        <a href="#compare" class="hero-btn">Start Comparing</a>
+    </section>
+
+    <!-- Cloud Provider Cards -->
+    <section class="providers">
+
+        <div class="provider-card aws">
+            <h2>AWS</h2>
+            <h3>Amazon Web Services</h3>
+            <p>Scalable and flexible cloud computing services.</p>
+            <a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer">
+                Explore AWS
+            </a>
+        </div>
+
+        <div class="provider-card azure">
+            <h2>Azure</h2>
+            <h3>Microsoft Azure</h3>
+            <p>Cloud solutions for modern applications and enterprises.</p>
+            <a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer">
+                Explore Azure
+            </a>
+        </div>
+
+        <div class="provider-card gcp">
+            <h2>GCP</h2>
+            <h3>Google Cloud Platform</h3>
+            <p>Cloud infrastructure, data analytics and AI services.</p>
+            <a href="https://cloud.google.com/" target="_blank" rel="noopener noreferrer">
+                Explore GCP
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison" id="compare">
+
+        <h2>Cloud Service Comparison</h2>
+        <p>Find similar services across cloud platforms.</p>
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search cloud services..."
+            aria-label="Search cloud services"
+        >
+
+        <!-- Category Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Compute">Compute</button>
+            <button class="filter-btn" data-category="Storage">Storage</button>
+            <button class="filter-btn" data-category="Networking">Networking</button>
+            <button class="filter-btn" data-category="Database">Database</button>
+            <button class="filter-btn" data-category="Security">Security</button>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Service Type</th>
+                        <th>AWS</th>
+                        <th>Azure</th>
+                        <th>Google Cloud</th>
+                    </tr>
+                </thead>
+                <tbody id="comparisonBody">
+                    <!-- JavaScript will load service data here -->
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About CloudCompare</h2>
+        <p>
+            CloudCompare is a simple educational platform
+            designed to help students, developers and cloud
+            engineers understand and compare cloud services
+            across major cloud providers.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>☁ CloudCompare</h3>
+        <p>Explore. Compare. Learn.</p>
+        <p>&copy; 2026 CloudCompare. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

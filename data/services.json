@@ -1,0 +1,157 @@
+
+[
+    {
+        "category": "Compute",
+        "service": "Virtual Machines",
+        "aws": "Amazon EC2",
+        "azure": "Azure Virtual Machines",
+        "gcp": "Compute Engine"
+    },
+    {
+        "category": "Compute",
+        "service": "Serverless Functions",
+        "aws": "AWS Lambda",
+        "azure": "Azure Functions",
+        "gcp": "Cloud Run functions"
+    },
+    {
+        "category": "Compute",
+        "service": "Kubernetes",
+        "aws": "Amazon EKS",
+        "azure": "Azure Kubernetes Service",
+        "gcp": "Google Kubernetes Engine"
+    },
+    {
+        "category": "Compute",
+        "service": "Auto Scaling",
+        "aws": "EC2 Auto Scaling",
+        "azure": "Virtual Machine Scale Sets",
+        "gcp": "Managed Instance Groups"
+    },
+    {
+        "category": "Storage",
+        "service": "Object Storage",
+        "aws": "Amazon S3",
+        "azure": "Azure Blob Storage",
+        "gcp": "Cloud Storage"
+    },
+    {
+        "category": "Storage",
+        "service": "Block Storage",
+        "aws": "Amazon EBS",
+        "azure": "Azure Managed Disks",
+        "gcp": "Persistent Disk"
+    },
+    {
+        "category": "Storage",
+        "service": "File Storage",
+        "aws": "Amazon EFS",
+        "azure": "Azure Files",
+        "gcp": "Filestore"
+    },
+    {
+        "category": "Storage",
+        "service": "Archive Storage",
+        "aws": "S3 Glacier Storage Classes",
+        "azure": "Azure Blob Archive Tier",
+        "gcp": "Cloud Storage Archive"
+    },
+    {
+        "category": "Networking",
+        "service": "Virtual Network",
+        "aws": "Amazon VPC",
+        "azure": "Azure Virtual Network",
+        "gcp": "Virtual Private Cloud"
+    },
+    {
+        "category": "Networking",
+        "service": "Load Balancing",
+        "aws": "Elastic Load Balancing",
+        "azure": "Azure Load Balancer",
+        "gcp": "Cloud Load Balancing"
+    },
+    {
+        "category": "Networking",
+        "service": "DNS",
+        "aws": "Amazon Route 53",
+        "azure": "Azure DNS",
+        "gcp": "Cloud DNS"
+    },
+    {
+        "category": "Networking",
+        "service": "Content Delivery Network",
+        "aws": "Amazon CloudFront",
+        "azure": "Azure Front Door",
+        "gcp": "Cloud CDN"
+    },
+    {
+        "category": "Networking",
+        "service": "NAT Gateway",
+        "aws": "AWS NAT Gateway",
+        "azure": "Azure NAT Gateway",
+        "gcp": "Cloud NAT"
+    },
+    {
+        "category": "Database",
+        "service": "Relational Database",
+        "aws": "Amazon RDS",
+        "azure": "Azure SQL Database",
+        "gcp": "Cloud SQL"
+    },
+    {
+        "category": "Database",
+        "service": "NoSQL Database",
+        "aws": "Amazon DynamoDB",
+        "azure": "Azure Cosmos DB",
+        "gcp": "Firestore"
+    },
+    {
+        "category": "Database",
+        "service": "Data Warehouse",
+        "aws": "Amazon Redshift",
+        "azure": "Azure Synapse Analytics",
+        "gcp": "BigQuery"
+    },
+    {
+        "category": "Database",
+        "service": "MySQL Database",
+        "aws": "Amazon RDS for MySQL",
+        "azure": "Azure Database for MySQL",
+        "gcp": "Cloud SQL for MySQL"
+    },
+    {
+        "category": "Security",
+        "service": "Access Management",
+        "aws": "AWS IAM",
+        "azure": "Azure RBAC",
+        "gcp": "Cloud IAM"
+    },
+    {
+        "category": "Security",
+        "service": "Key Management",
+        "aws": "AWS KMS",
+        "azure": "Azure Key Vault",
+        "gcp": "Cloud KMS"
+    },
+    {
+        "category": "Security",
+        "service": "Secrets Management",
+        "aws": "AWS Secrets Manager",
+        "azure": "Azure Key Vault",
+        "gcp": "Secret Manager"
+    },
+    {
+        "category": "Security",
+        "service": "Web Application Firewall",
+        "aws": "AWS WAF",
+        "azure": "Azure Web Application Firewall",
+        "gcp": "Cloud Armor"
+    },
+    {
+        "category": "Security",
+        "service": "DDoS Protection",
+        "aws": "AWS Shield",
+        "azure": "Azure DDoS Protection",
+        "gcp": "Cloud Armor"
+    }
+]
